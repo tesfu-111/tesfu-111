@@ -25,7 +25,7 @@ passionate about learning technology and building useful software.
 
 - 🎓 Studying Computer Science
 - 💻 Learning programming and software development
-- 🤖 Interested in AI agents and workflow automation
+- 🤖 Interested in IOT 
 - 🌐 Exploring web development
 - 🎯 Goal: Become a professional web developer
 - 🇪🇹 Based in Ethiopia
@@ -51,12 +51,9 @@ passionate about learning technology and building useful software.
 ### ⚙️ Backend Development
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+
 </p>
 
 ### 🗄 Databases
@@ -64,40 +61,19 @@ passionate about learning technology and building useful software.
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 </p>
-### 🤖 AI & Machine Learning
-<p>
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-7B61FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Machine_Learning-00A67D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-</p>
+
 ### 🔧 Tools & Technologies
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-FCC624?style=for-the-badge&logo=Render&logoColor=black" />
+  <img src="https://img.shields.io/badge/vercel-2496ED?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
 ---
-
-## 📂 Featured Projects
-
-### 🌐 My First Web Project
-A website I'm building to practice web development.
-
-### 🤖 AI Automation Project
-A future project for automating everyday tasks with AI.
-
-### 💻 Computer Science Projects
-Programming assignments and projects from my studies.
-
 ---
 
 ## 📊 GitHub Analytics
