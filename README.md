@@ -1,4 +1,4 @@
-```html
+
 <h1 align="center">Hi 👋, I'm Tesfaye Kebede</h1>
 
 <h3 align="center">
@@ -6,15 +6,15 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Ideas+into+Reality+with+Code;Exploring+Web+Development;Learning+AI+and+Automation;Turning+Problems+into+Solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+Ideas+into+Reality+with+Code;Exploring+Web+Development;Learning+AI+and+Automation;Turning+Problems+into+Solutions" alt="Typing SVG"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/tesfu-111">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-0B1020?style=for-the-badge&logo=github&logoColor=22D3EE"/>
   </a>
   <a href="mailto:amtesfa09@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -94,16 +94,51 @@ real-world software solutions that solve everyday problems.
 
 ---
 
-## 📊 GitHub Analytics
+## ⚡ Developer Analytics
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tesfu-111&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E5B83D&icon_color=E5B83D&text_color=FFFFFF&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tesfu-111&layout=compact&hide_border=true&bg_color=0D1117&title_color=E5B83D&text_color=FFFFFF" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=tesfu-111&hide_border=true&background=0D1117&ring=E5B83D&fire=E5B83D&currStreakLabel=E5B83D&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-</p>
+### 📈 GitHub Statistics & Total Contributions
+
+<a href="https://gitshine.com/stats/tesfu-111">
+  <img
+    src="https://gitshine.com/card/tesfu-111?theme=night"
+    width="100%"
+    alt="GitHub Statistics and All-Time Contributions"
+  />
+</a>
+
+<br/><br/>
+
+### 🔥 Contribution Streak
+
+<img
+  width="90%"
+  src="https://streak-stats.demolab.com?user=tesfu-111&theme=transparent&hide_border=true&background=0B1020&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=64748B&currStreakNum=FFFFFF&sideNums=22D3EE"
+  alt="GitHub Contribution Streak"
+/>
+
+<br/><br/>
+
+### 🚀 My Coding Activity
+
+<img
+  src="https://gitshine.com/graph?username=tesfu-111&bg_color=0B1020&color=A78BFA&line=22D3EE&point=FFFFFF&area=true&area_color=312E81&hide_border=true&custom_title=Tesfaye%27s%20Contribution%20Journey"
+  width="100%"
+  alt="Contribution Activity Graph"
+/>
+
+<br/><br/>
+
+### 🏆 Achievement Showcase
+
+<img
+  src="https://gitshine.com/trophy?username=tesfu-111&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=6"
+  width="100%"
+  alt="GitHub Trophies"
+/>
+
+</div>
 
 ---
 
@@ -127,4 +162,3 @@ real-world software solutions that solve everyday problems.
   <br/><br/>
   <b>Keep Learning 🚀 | Keep Building 💻 | Keep Growing 🌱</b>
 </p>
-```
