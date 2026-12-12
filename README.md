@@ -39,7 +39,7 @@ real-world software solutions that solve everyday problems.
 
 ---
 
-## 🛠️ Tech Stack & Technologies
+##  Tech Stack & Technologies
 
 ###  Frontend Development
 
@@ -142,7 +142,7 @@ real-world software solutions that solve everyday problems.
 
 ---
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 <p align="center">
   <a href="https://github.com/tesfu-111">
