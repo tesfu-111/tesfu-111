@@ -20,23 +20,22 @@
 
 ---
 
-##  About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science student at
-[Harambee University](https://harambeeuniversity.edu.et),
-based in Ethiopia 🇪🇹.
+I'm a Computer Science student at [Harambee University](https://harambeeuniversity.edu.et), based in Ethiopia 🇪🇹, passionate about software engineering, technology, and innovation.
 
-I'm passionate about technology, programming, and building
-real-world software solutions that solve everyday problems.
+I enjoy designing and developing practical software solutions that address real-world challenges. My interests include full-stack development, mobile application development, artificial intelligence, and emerging technologies.
 
-- 🎓 Computer Science Student
-- 💻 Interested in Software Development
-- 🌐 Exploring Modern Web Development
-- 🤖 Interested in Artificial Intelligence and Automation
-- 📡 Exploring Internet of Things (IoT)
-- 🛠️ Building practical software projects
-- 🎯 Goal: Become a Professional Software Developer
+- 🎓 **Education:** BSc in Computer Science – Harambee University
+- 💻 **Focus:** Software Engineering & Application Development
+- 🌐 **Interests:** Full-Stack Web Development
+- 📱 **Mobile Development:** Flutter & Dart
+- 🤖 **Exploring:** Artificial Intelligence & Automation
+- 📡 **Technology:** Internet of Things (IoT)
+- 🛠️ **Experience:** Developing practical, real-world software projects
+- 🎯 **Career Goal:** To become a skilled Software Engineer and build innovative technology solutions.
 
+I believe in continuous learning, problem-solving, and turning ideas into impactful digital solutions.
 ---
 
 ##  Tech Stack & Technologies
@@ -83,14 +82,17 @@ real-world software solutions that solve everyday problems.
 
 ---
 
-##  What I'm Interested In Building
+## 🚀 What I'm Interested In Building
 
-- 🌐 Modern Web Applications
-- 🎓 Harambee University Scheduling Management Systems
-- 🚌 Adama Smart Station Systems
-- 🤖 AI-Powered Applications
-- 📡 IoT-Based Solutions
-- 📊 Management and Information Systems
+- 🌐 Full-Stack Web Applications
+- 📱 Mobile Applications with Flutter
+- 🎓 Harambee University Class Scheduling Management System
+- ⛪ Gibi Gubae Student Management System
+- 🚌 Adama Smart Station Management System
+- 🤖 AI-Powered Applications & Automation
+- 📡 Internet of Things (IoT) Solutions
+- 📊 Data-Driven Management Information Systems
+- 💡 Innovative Software Solutions to Real-World Problems
 
 ---
 
